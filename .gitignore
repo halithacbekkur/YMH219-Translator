@@ -1,0 +1,26 @@
+## Derleme çıktıları
+bin/
+obj/
+
+## IDE / Editör
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet
+*.nupkg
+**/packages/*
+*.nuget.props
+
+## Geçici dosyalar
+*.tmp
+*.bak
+*.swp
+~$*
+
+## Yerel ayarlar ve kullanıcı geçmişi
+appsettings.local.json
+gecmis.json
